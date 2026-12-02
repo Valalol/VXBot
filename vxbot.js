@@ -38,7 +38,7 @@ client.on(Events.MessageCreate, (message) => {
     const redditRegex = /https:\/\/www\.reddit\.com\/([^\s]+)/gi;
     let redditMatch;
     while ((redditMatch = redditRegex.exec(message.content)) !== null) {
-        replyLinks.push(`https://www.rxddit.com/${redditMatch[1]}`);
+        replyLinks.push(`https://www.vxreddit.com/${redditMatch[1]}`);
     }
 
     // Send all links in one reply if any found
